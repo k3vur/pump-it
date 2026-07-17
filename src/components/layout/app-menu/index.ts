@@ -1,6 +1,7 @@
 import { AppMenuContainer } from "./app-menu-container";
 import { AppMenuContent } from "./app-menu-content";
-import { AppMenuHandle, AppMenuTrigger } from "./app-menu-handle";
+import { AppMenuHandle } from "./app-menu-handle";
+import { AppMenuTrigger } from "./app-menu-trigger";
 
 export const AppMenu = {
   Container: AppMenuContainer,
