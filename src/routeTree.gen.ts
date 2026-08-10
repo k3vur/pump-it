@@ -9,25 +9,15 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TodaysWorkoutRouteImport } from './routes/todays-workout'
-import { Route as PlanRouteImport } from './routes/plan'
-import { Route as DebugRouteImport } from './routes/debug'
-import { Route as AddVideoRouteImport } from './routes/add-video'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AddVideoRouteImport } from './routes/add-video'
+import { Route as DebugRouteImport } from './routes/debug'
+import { Route as PlanRouteImport } from './routes/plan'
+import { Route as TodaysWorkoutRouteImport } from './routes/todays-workout'
 
-const TodaysWorkoutRoute = TodaysWorkoutRouteImport.update({
-  id: '/todays-workout',
-  path: '/todays-workout',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PlanRoute = PlanRouteImport.update({
-  id: '/plan',
-  path: '/plan',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DebugRoute = DebugRouteImport.update({
-  id: '/debug',
-  path: '/debug',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AddVideoRoute = AddVideoRouteImport.update({
@@ -35,9 +25,19 @@ const AddVideoRoute = AddVideoRouteImport.update({
   path: '/add-video',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const DebugRoute = DebugRouteImport.update({
+  id: '/debug',
+  path: '/debug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanRoute = PlanRouteImport.update({
+  id: '/plan',
+  path: '/plan',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TodaysWorkoutRoute = TodaysWorkoutRouteImport.update({
+  id: '/todays-workout',
+  path: '/todays-workout',
   getParentRoute: () => rootRouteImport,
 } as any)
 
@@ -81,25 +81,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/todays-workout': {
-      id: '/todays-workout'
-      path: '/todays-workout'
-      fullPath: '/todays-workout'
-      preLoaderRoute: typeof TodaysWorkoutRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/plan': {
-      id: '/plan'
-      path: '/plan'
-      fullPath: '/plan'
-      preLoaderRoute: typeof PlanRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/debug': {
-      id: '/debug'
-      path: '/debug'
-      fullPath: '/debug'
-      preLoaderRoute: typeof DebugRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/add-video': {
@@ -109,11 +95,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AddVideoRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/debug': {
+      id: '/debug'
+      path: '/debug'
+      fullPath: '/debug'
+      preLoaderRoute: typeof DebugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/plan': {
+      id: '/plan'
+      path: '/plan'
+      fullPath: '/plan'
+      preLoaderRoute: typeof PlanRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/todays-workout': {
+      id: '/todays-workout'
+      path: '/todays-workout'
+      fullPath: '/todays-workout'
+      preLoaderRoute: typeof TodaysWorkoutRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
