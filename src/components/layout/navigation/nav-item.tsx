@@ -1,5 +1,5 @@
 import { NavigationMenu } from "@base-ui/react";
-import { cn } from "cnfast";
+import { cn } from "cn";
 import type { PropsWithChildren } from "react";
 
 type NavItemProps = PropsWithChildren<{}>;

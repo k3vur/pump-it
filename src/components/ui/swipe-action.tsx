@@ -1,4 +1,4 @@
-import { cn } from "cnfast";
+import { cn } from "cn";
 import { motion } from "motion/react";
 import type { PropsWithChildren, ReactNode } from "react";
 

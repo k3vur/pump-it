@@ -1,6 +1,6 @@
 import { NavigationMenu } from "@base-ui/react";
 import { createLink, type LinkComponent } from "@tanstack/react-router";
-import { cn } from "cnfast";
+import { cn } from "cn";
 import type { LucideIcon } from "lucide-react";
 import { motion } from "motion/react";
 import { forwardRef, type AnchorHTMLAttributes } from "react";

@@ -1,4 +1,4 @@
-import { cn } from "cnfast";
+import { cn } from "cn";
 import type { PropsWithChildren } from "react";
 
 type ZStackProps = Readonly<PropsWithChildren<{ className?: string }>>;

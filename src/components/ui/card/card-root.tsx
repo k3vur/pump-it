@@ -1,4 +1,4 @@
-import { cn } from "cnfast";
+import { cn } from "cn";
 import type { PropsWithChildren } from "react";
 
 type CardRootProps = Readonly<PropsWithChildren<{ className?: string }>>;
